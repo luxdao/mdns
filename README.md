@@ -2,6 +2,8 @@
 
 # mdns
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/mdns&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/mdns&ref=main&action=edit)
+
 Zero-configuration peer discovery for local networks using mDNS/DNS-SD.
 
 ```go
