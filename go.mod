@@ -1,4 +1,4 @@
-module github.com/luxfi/mdns
+module lux.network/mdns
 
 go 1.27.1
 

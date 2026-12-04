@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/mdns"
+	"lux.network/mdns"
 )
 
 func Example() {

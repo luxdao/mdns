@@ -1,7 +1,7 @@
 # Hanzo Mdns
 
 ## Overview
-Go module: github.com/luxfi/mdns
+Go module: lux.network/mdns
 
 ## Tech Stack
 - **Language**: Go
